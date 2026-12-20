@@ -33,9 +33,25 @@ Other versions and architectures have not been verified.
 
 ## Installation
 
-Run from the project directory:
+### Prerequisites
 
-    ./install.sh
+- Native GNOME Calendar installed through APT.
+- A compatible environment (see Tested environment above).
+- Git.
+
+If Git is not installed:
+
+```bash
+sudo apt install git
+```
+
+### Download and install
+
+```bash
+git clone https://github.com/pouria-f/gnome-calendar-jalali-addon.git
+cd gnome-calendar-jalali-addon
+./install.sh
+```
 
 The installer checks dependencies, compiles the add-on,
 installs the shared library, and configures user-level
@@ -44,20 +60,43 @@ desktop and D-Bus activation overrides.
 Missing build dependencies can be installed through APT
 with the user's permission.
 
-After installation, open GNOME Calendar normally.
+## Usage
+
+After installation, open GNOME Calendar normally:
+
+- From the application launcher.
+- From the GNOME top-bar calendar.
+
+Persian dates will automatically appear alongside Gregorian
+dates in the month view.
+
+No additional application, manual activation, or system
+reboot is required.
+
+Existing calendar accounts, events, and synchronization
+remain managed by GNOME Calendar.
+
+## Updating
+
+Navigate to your cloned repository and run:
+
+```bash
+git pull
+./install.sh
+```
 
 ## Uninstallation
 
-    ./uninstall.sh
+From the cloned project directory, run:
+
+```bash
+./uninstall.sh
+```
 
 The uninstaller removes the add-on and its activation
 overrides, restoring the original application behavior.
 
-## Updating
-
-Run the installer again:
-
-    ./install.sh
+Open GNOME Calendar normally again.
 
 ## Important
 
